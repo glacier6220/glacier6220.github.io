@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深体文化网站_深体文化品牌官网_深体文化生活方式与城市美学</title>
+<meta name="description" content="深体文化网站是深体文化品牌官方网站，聚焦身体美学、城市生活方式与人文内容，提供专题报道、活动资讯与深度访谈。">
+<meta name="keywords" content="深体文化网站,深体文化,身体美学,城市生活方式,人文访谈">
+<meta name="author" content="深体文化">
+<link rel="canonical" href="https://www.shenti-culture.example/">
+<meta property="og:title" content="深体文化网站 | 深体文化品牌官网">
+<meta property="og:description" content="深体文化网站，记录身体美学与城市生活方式的深度内容平台。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "深体文化",
+  "url": "https://www.shenti-culture.example/",
+  "description": "深体文化网站聚焦身体美学、城市生活方式与人文深度内容。",
+  "foundingDate": "2018",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.shenti-culture.example/about",
+    "https://www.shenti-culture.example/topics"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "深体文化网站",
+  "url": "https://www.shenti-culture.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.shenti-culture.example/search?q={query}",
+    "query-input": "required name=query"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4b5e;
+  --brand-2:#2c7a7b;
+  --accent:#e07a5f;
+  --ink:#1c2b33;
+  --muted:#5a6b73;
+  --bg:#f3f7f8;
+  --card:#ffffff;
+  --line:#d8e3e6;
+  --shadow:0 10px 30px rgba(31,75,94,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none;transition:color .25s}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;font-weight:700;letter-spacing:.5px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.wrap{padding:0 32px}}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(243,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:14px 0;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;color:var(--brand);
+  letter-spacing:2px;display:flex;align-items:center;gap:8px;
+}
+.logo span.dot{
+  width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  display:inline-block;
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);cursor:pointer;
+}
+.nav-toggle span{display:block;height:2px;width:22px;margin:0 auto;background:var(--brand);transition:.3s}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+nav.main{display:none;width:100%}
+nav.main.show{display:block}
+nav.main ul{list-style:none;display:flex;flex-direction:column;gap:2px;padding:10px 0 4px}
+nav.main a{
+  display:block;padding:10px 12px;border-radius:10px;
+  color:var(--ink);font-weight:600;font-size:.95rem;
+}
+nav.main a:hover,nav.main a.active{background:rgba(44,122,123,.12);color:var(--brand)}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  nav.main{display:block;width:auto}
+  nav.main ul{flex-direction:row;gap:6px;padding:0}
+  nav.main a{padding:8px 14px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#123741 0%,#1f4b5e 55%,#2c7a7b 100%);
+  color:#eef6f7;padding:56px 0 64px;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,122,95,.45),transparent 65%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:32px}
+.hero h1{font-size:clamp(1.7rem,4.4vw,3rem);letter-spacing:1px}
+.hero p.lead{margin-top:16px;font-size:1.02rem;color:#cfe2e6;max-width:38em}
+.hero .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero .tags span{
+  font-size:.82rem;padding:6px 14px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.35);color:#e7f1f3;
+}
+.hero figure{margin-top:6px}
+.hero figure img{border-radius:var(--radius);box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.hero figcaption{font-size:.8rem;color:#bcd4d9;margin-top:10px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  border:none;font:inherit;font-weight:700;font-size:.95rem;
+  padding:12px 24px;border-radius:999px;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9654c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eef6f7;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+@media(min-width:880px){
+  .hero{padding:80px 0 88px}
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}
+}
+
+/* section basics */
+section{padding:64px 0}
+section h2.sec-title{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);
+  position:relative;padding-left:18px;margin-bottom:10px;
+}
+section h2.sec-title::before{
+  content:"";position:absolute;left:0;top:8px;bottom:8px;width:6px;border-radius:6px;
+  background:linear-gradient(var(--accent),var(--brand-2));
+}
+.sec-sub{color:var(--muted);max-width:46em;margin-bottom:34px;font-size:.98rem}
+
+/* about */
+.about-grid{display:grid;gap:30px}
+.about-grid p+p{margin-top:14px}
+.about-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
+.fact{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;text-align:center;box-shadow:var(--shadow);
+}
+.fact b{display:block;font-size:1.5rem;color:var(--brand-2)}
+.fact small{color:var(--muted);font-size:.82rem}
+@media(min-width:880px){
+  .about-grid{grid-template-columns:1.1fr .9fr;align-items:start}
+  .about-facts{grid-template-columns:repeat(2,1fr)}
+}
+
+/* filter + cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  margin-bottom:26px;
+}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  cursor:pointer;font:inherit;font-size:.85rem;font-weight:600;
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--muted);transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:8px;flex:1;min-width:220px;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:6px 16px;
+}
+.search-box input{
+  border:none;background:transparent;font:inherit;font-size:.9rem;
+  flex:1;padding:8px 0;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box svg{flex:none;color:var(--muted)}
+.filter-note{font-size:.85rem;color:var(--muted);margin-bottom:18px;min-height:1.2em}
+
+.cards{display:grid;gap:22px}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(31,75,94,.18)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#cfdfe3}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;left:12px;top:12px;background:rgba(31,75,94,.9);
+  color:#fff;font-size:.72rem;padding:4px 10px;border-radius:999px;letter-spacing:1px;
+}
+.card .body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1;gap:10px}
+.card h3{font-size:1.05rem;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--muted);flex:1}
+.card .meta{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:5px;cursor:pointer;
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  font:inherit;font-size:.78rem;padding:4px 11px;color:var(--muted);transition:.22s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:rgba(224,122,95,.14);border-color:var(--accent);color:var(--accent)}
+.empty-card{
+  grid-column:1/-1;text-align:center;padding:48px 20px;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* topics split */
+.topics{background:#e7f1f2}
+.topic-grid{display:grid;gap:22px}
+@media(min-width:768px){.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.topic-grid{grid-template-columns:repeat(3,1fr)}}
+.topic{
+  background:var(--card);border-radius:var(--radius);padding:24px;
+  border:1px solid var(--line);border-top:4px solid var(--brand-2);
+  transition:.25s;box-shadow:var(--shadow);
+}
+.topic:hover{transform:translateY(-4px);border-top-color:var(--accent)}
+.topic h3{color:var(--brand);font-size:1.05rem;margin-bottom:10px}
+.topic p{font-size:.9rem;color:var(--muted)}
+.topic ul{list-style:none;margin-top:12px;font-size:.86rem;color:var(--muted)}
+.topic ul li{padding-left:16px;position:relative;margin-top:6px}
+.topic ul li::before{content:"·";position:absolute;left:2px;color:var(--accent);font-weight:800}
+
+/* timeline / events */
+.events{display:grid;gap:16px}
+.event{
+  display:grid;gap:6px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:20px 22px;transition:.25s;
+}
+.event:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.event time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.event h3{font-size:1rem;color:var(--ink)}
+.event p{font-size:.88rem;color:var(--muted)}
+@media(min-width:860px){
+  .events{grid-template-columns:repeat(2,1fr)}
+}
+
+/* faq */
+.faq-list{display:grid;gap:12px;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;cursor:pointer;border:none;background:transparent;
+  font:inherit;font-weight:700;color:var(--ink);padding:18px 20px;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ico{transition:transform .3s;color:var(--brand-2);font-size:1.2rem;line-height:1;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a p{padding:0 20px 20px;font-size:.92rem;color:var(--muted)}
+
+/* newsletter + quote */
+.split{display:grid;gap:26px}
+@media(min-width:880px){.split{grid-template-columns:1.05fr .95fr;align-items:center}}
+.quote-box{
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#eef6f7;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow);
+}
+.quote-box blockquote{font-size:1.1rem;line-height:1.9;font-weight:600}
+.quote-box cite{display:block;margin-top:16px;font-style:normal;color:#c9e0e3;font-size:.88rem}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.form-card h3{color:var(--brand);margin-bottom:8px;font-size:1.15rem}
+.form-card p.small{font-size:.88rem;color:var(--muted);margin-bottom:16px}
+.form-row{display:flex;flex-wrap:wrap;gap:10px}
+.form-row input{
+  flex:1;min-width:180px;font:inherit;font-size:.92rem;padding:12px 16px;
+  border:1px solid var(--line);border-radius:999px;background:var(--bg);
+}
+.form-row input:focus{outline:none;border-color:var(--brand-2)}
+.form-msg{font-size:.85rem;margin-top:12px;color:var(--brand-2);min-height:1.2em;font-weight:600}
+
+/* footer */
+footer.site{
+  background:#123741;color:#c6dade;padding:52px 0 28px;margin-top:24px;
+}
+.foot-grid{display:grid;gap:30px}
+@media(min-width:768px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:14px;letter-spacing:1px}
+footer.site p{font-size:.88rem;color:#a8c4c9}
+footer.site ul{list-style:none;display:grid;gap:8px}
+footer.site ul a{color:#c6dade;font-size:.88rem}
+footer.site ul a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:.8rem;color:#8fb0b6;
+}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.35s;z-index:300;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;z-index:250;transition:.25s;
+}
+#toTop.show{display:flex;align-items:center;justify-content:center}
+#toTop:hover{background:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a href="#top" class="logo"><span class="dot"></span>深体文化</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#about">关于深体</a></li>
+          <li><a href="#topics">内容专题</a></li>
+          <li><a href="#features">精选文章</a></li>
+          <li><a href="#events">活动资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">深体文化网站：以身体为尺，丈量城市的温度</h1>
+        <p class="lead">深体文化网站是一处关注身体美学、城市生活方式与人文感受的内容空间。我们相信，身体的感受是最诚实的文化记录——它记下你走过的街巷、穿过的季节、遇见的人，也记下你如何在日常里与自己相处。</p>
+        <div class="tags">
+          <span>身体美学</span>
+          <span>城市漫游</span>
+          <span>深度访谈</span>
+          <span>生活方式</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">阅读精选内容</a>
+          <a class="btn btn-ghost" href="#join">订阅深体通讯</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/shenti-hero/720/560" alt="深体文化网站主编在城市天台上观察光影与身体姿态的场景照" width="720" height="560" loading="eager">
+        <figcaption>深体文化 · 城市观察计划「身体与光」现场记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 class="sec-title" id="about-title">关于深体文化</h2>
+      <p class="sec-sub">一个以身体感知为起点、以城市生活为半径的文化品牌。</p>
+      <div class="about-grid">
+        <div>
+          <p>深体文化网站是深体文化品牌对外呈现的主要窗口。我们从「深体」二字出发：深，是对感受的深入；体，是身体的在场。比起宏大的叙事，我们更愿意记录那些具体的时刻——一个人在清晨的地铁里闭眼呼吸，一位手艺人在工作台前重复同一个动作上千次，一群年轻人在旧城区把废弃的厂房改成排练厅。</p>
+          <p>深体文化网站的内容由编辑团队与特约作者共同完成，覆盖身体美学、城市漫游、手艺与器物、深体访谈四大板块。我们坚持长文与慢阅读，也坚持让每一条内容都能被验证、被追问、被使用。深体文化网站不追求信息的密度，而追求理解的深度。</p>
+          <p>在深体文化网站，你会看到关于身体如何被理解、被照料、被表达的文章；会看到城市如何塑造人的步态与呼吸；也会看到那些在日常里坚持做一件小事的人。深体文化希望成为一张可随身携带的地图，帮你在嘈杂里找到自己的节奏。</p>
+          <div class="about-facts">
+            <div class="fact"><b>8</b><small>年持续内容耕耘</small></div>
+            <div class="fact"><b>320+</b><small>深度原创长文</small></div>
+            <div class="fact"><b>14</b><small>城市漫游站点</small></div>
+            <div class="fact"><b>26</b><small>深体访谈对象</small></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/shenti-about/640/760" alt="深体文化编辑团队在旧城工作室整理采访手记与影像档案" width="640" height="760" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" class="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <h2 class="sec-title" id="topics-title">深体文化的内容专题</h2>
+      <p class="sec-sub">四条主线，构成深体文化网站对生活的持续观察。</p>
+      <div class="topic-grid">
+        <article class="topic">
+          <h3>身体美学</h3>
+          <p>讨论身体如何被看见、被理解、被善待。从呼吸训练到体态观察，从日常穿着到运动习惯，深体文化网站试图把「身体」从抽象概念还原为可感的经验。</p>
+          <ul>
+            <li>呼吸与姿态的日常练习</li>
+            <li>身体叙事与自我认知</li>
+            <li>运动中的人与时间</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <h3>城市漫游</h3>
+          <p>以脚步为工具，重新阅读城市。深体文化网站的城市漫游不打卡地标，而是记录街区里被忽略的细节：一段台阶、一间修鞋铺、一条黄昏时最安静的路。</p>
+          <ul>
+            <li>街区与步行动线</li>
+            <li>旧城更新中的身体记忆</li>
+            <li>城市里的安静角落</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <h3>手艺与器物</h3>
+          <p>关注那些需要身体长期投入的技艺。深体文化网站相信，手艺人的身体是最诚实的档案，器物上留下的痕迹，是时间与耐心的共同签名。</p>
+          <ul>
+            <li>器物背后的人手</li>
+            <li>重复劳动中的节奏感</li>
+            <li>材料与季节的关系</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <h3>深体访谈</h3>
+          <p>与研究者、创作者、普通从业者面对面。深体文化网站的访谈不追热点，只关心一个人如何理解自己的身体、职业与日常选择。</p>
+          <ul>
+            <li>创作者的一天</li>
+            <li>职业中的身体经验</li>
+            <li>慢生活的真实成本</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <h3>生活方法论</h3>
+          <p>深体文化网站整理可执行的生活方法：如何安排一天的体力，如何选择一件长期使用的物品，如何在都市噪音中保留一段属于自己的安静。</p>
+          <ul>
+            <li>作息与精力的分配</li>
+            <li>长期主义的消费观</li>
+            <li>独处与社交的平衡</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <h3>影像与现场</h3>
+          <p>用影像补充文字无法抵达的部分。深体文化网站的现场记录强调克制与真实，不摆拍、不过度修饰，让身体与空间保持原本的关系。</p>
+          <ul>
+            <li>活动现场的瞬间</li>
+            <li>工作台上的手部特写</li>
+            <li>城市光影的日常采集</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features with filter/search + like -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 class="sec-title" id="features-title">精选文章</h2>
+      <p class="sec-sub">深体文化网站的近期原创内容，可按专题筛选，也可直接搜索标题与摘要。</p>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按专题筛选文章">
+          <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="身体美学" aria-pressed="false">身体美学</button>
+          <button class="chip" data-cat="城市漫游" aria-pressed="false">城市漫游</button>
+          <button class="chip" data-cat="手艺与器物" aria-pressed="false">手艺与器物</button>
+          <button class="chip" data-cat="深体访谈" aria-pressed="false">深体访谈</button>
+        </div>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" id="searchInput" placeholder="搜索深体文化网站的文章…" aria-label="搜索文章">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="身体美学" data-key="呼吸 姿态 清晨 练习 身体美学 深体文化">
+          <div class="thumb"><img src="https://picsum.photos/seed/shenti-a1/560/350" alt="清晨窗边进行呼吸与姿态练习的人，深体文化身体美学专题配图" loading="lazy" width="560" height="350"><span class="badge">身体美学</span></div>
+          <div class="body">
+            <h3>从一次深呼吸开始：身体感知的日常练习</h3>
+            <p>深体文化网站记录了一组为期三周的呼吸与站姿练习，参与者用日志描述身体如何慢慢「回到自己」。方法简单，难在坚持。</p>
+            <div class="meta"><span>2026.11.18</span>
+              <button class="like-btn" data-likes="42" aria-pressed="false"><span aria-hidden="true">♡</span> <b>42</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市漫游" data-key="旧城 台阶 步行 黄昏 街区 城市漫游 深体文化">
+          <div class="thumb"><img src="https://picsum.photos/seed/shenti-a2/560/350" alt="黄昏时旧城区的石阶与步行的人影，深体文化城市漫游专题配图" loading="lazy" width="560" height="350"><span class="badge">城市漫游</span></div>
+          <div class="body">
+            <h3>一条街的黄昏：步行者的城市笔记</h3>
+            <p>深体文化网站的漫游路线不设终点。这一次，我们从旧城的十六级台阶出发，走到菜市场收摊，用脚步丈量一条街的情绪变化。</p>
+            <div class="meta"><span>2026.11.09</span>
+              <button class="like-btn" data-likes="67" aria-pressed="false"><span aria-hidden="true">♡</span> <b>67</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手艺与器物" data-key="木工 器物 手艺人 工作台 重复 手艺与器物 深体文化">
+          <div class="thumb"><img src="https://picsum.photos/seed/shenti-a3/560/350" alt="木工手艺人在工作台上打磨木器的手部特写，深体文化手艺与器物专题配图" loading="lazy" width="560" height="350"><span class="badge">手艺与器物</span></div>
+          <div class="body">
+            <h3>工作台上的手：木器手艺人的一千次重复</h3>
+            <p>深体文化网站走进一间不足二十平方米的木工房，观察一双手如何在重复中获得稳定，也观察器物如何反过来改变使用者的生活节奏。</p>
+            <div class="meta"><span>2026.10.27</span>
+              <button class="like-btn" data-likes="55" aria-pressed="false"><span aria-hidden="true">♡</span> <b>55</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="深体访谈" data-key="访谈 舞者 排练厅 身体 职业 深体文化">
+          <div class="thumb"><img src="https://picsum.photos/seed/shenti-a4/560/350" alt="舞者在排练厅内调整身体姿态的访谈现场照，深体文化深体访谈配图" loading="lazy" width="560" height="350"><span class="badge">深体访谈</span></div>
+          <div class="body">
+            <h3>对话舞者：身体是职业，也是生活</h3>
+            <p>一位现代舞者向深体文化网站讲述她的日常：排练、恢复、受伤、重返舞台。她说，身体教会她的第一件事，是诚实。</p>
+            <div class="meta"><span>2026.10.15</span>
+              <button class="like-btn" data-likes="81" aria-pressed="false"><span aria-hidden="true">♡</span> <b>81</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="身体美学" data-key="穿着 衣物 触感 季节 面料 身体美学 深体文化">
+          <div class="thumb"><img src="https://picsum.photos/seed/shenti-a5/560/350" alt="自然光下悬挂的棉麻衣物与面料细节，深体文化身体美学专题配图" loading="lazy" width="560" height="350"><span class="badge">身体美学</span></div>
+          <div class="body">
+            <h3>衣服的第二层皮肤：关于触感的诚实选择</h3>
+            <p>深体文化网站采访了三位长期穿着天然面料的普通使用者，讨论衣物如何影响一天的状态——不是时尚，而是与身体的相处。</p>
+            <div class="meta"><span>2026.09.30</span>
+              <button class="like-btn" data-likes="38" aria-pressed="false"><span aria-hidden="true">♡</span> <b>38</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市漫游" data-key="地铁 通勤 安静 城市 节奏 城市漫游 深体文化">
+          <div class="thumb"><img src="https://picsum.photos/seed/shenti-a6/560/350" alt="清晨地铁站台等待通勤的人群与延伸的轨道，深体文化城市漫游配图" loading="lazy" width="560" height="350"><span class="badge">城市漫游</span></div>
+          <div class="body">
+            <h3>通勤四十分钟：城市里最被低估的独处时间</h3>
+            <p>深体文化网站把通勤当作一种城市体验来研究。四十分钟的地铁，可以是消耗，也可以是一天里唯一不被安排的空白。</p>
+            <div class="meta"><span>2026.09.12</span>
+              <button class="like-btn" data-likes="49" aria-pressed="false"><span aria-hidden="true">♡</span> <b>49</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <h2 class="sec-title" id="events-title">深体文化活动资讯</h2>
+      <p class="sec-sub">线下见面、工作坊与城市漫游，深体文化网站会提前发布参与方式。</p>
+      <div class="events">
+        <article class="event">
+          <time datetime="2026-12-13">2026.12.13 · 周六</time>
+          <h3>身体与光：城市天台摄影工作坊</h3>
+          <p>深体文化网站组织的半日工作坊，从观察光影开始，练习用身体位置理解空间。限额二十人，报名后将收到详细集合信息。</p>
+        </article>
+        <article class="event">
+          <time datetime="2026-12-20">2026.12.20 · 周六</time>
+          <h3>慢步旧城：两小时无目的漫游</h3>
+          <p>不带地图，不设讲解。参与者只需准备一双好走的鞋，跟随深体文化网站的领队穿过旧城的三条小巷与两处院落。</p>
+        </article>
+        <article class="event">
+          <time datetime="2027-01-10">2027.01.10 · 周日</time>
+          <h3>深体访谈现场：和手艺人对谈器物</h3>
+          <p>深体文化网站邀请木器与织物两位手艺人同台，聊材料、季节与重复劳动。现场设有器物触摸环节，可近距离观察细节。</p>
+        </article>
+        <article class="event">
+          <time datetime="2027-01-24">2027.01.24 · 周日</time>
+          <h3>冬日下午的身体练习课</h3>
+          <p>一次以呼吸和放松为主的身体练习，适合长期伏案者。深体文化网站提醒：请穿宽松衣物，课程不涉及高强度运动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote + subscribe -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap split">
+      <div class="quote-box">
+        <h2 class="sec-title" id="join-title" style="color:#fff">深体文化的话</h2>
+        <blockquote>「我们记录身体，是因为身体从不撒谎。它记得你如何生活，也提醒你还可以怎样生活。」</blockquote>
+        <cite>—— 深体文化网站编辑部</cite>
+      </div>
+      <div class="form-card">
+        <h3>订阅深体文化通讯</h3>
+        <p class="small">每周一封邮件，包含深体文化网站的新文章、活动预告与编辑手记。不发广告，随时可退订。</p>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </div>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 class="sec-title" id="faq-title">关于深体文化网站的常见问题</h2>
+      <p class="sec-sub">如果你刚认识深体文化，可以从这几个问题开始。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深体文化网站主要发布什么内容？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>深体文化网站以身体美学、城市漫游、手艺与器物、深体访谈四条主线为主，辅以生活方法论与影像现场。所有内容均为原创或经授权整理，注重可读性与信息准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深体文化网站的内容多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>深体文化网站保持每周两到三篇的更新节奏，重大专题会提前在通讯与活动页预告。慢阅读是我们的选择，因此不会为更新频率牺牲内容质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或参与深体文化的活动吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。深体文化网站欢迎与身体、城市、手艺相关的非虚构写作与影像投稿。活动参与方式会在每期资讯中说明，部分活动需要提前报名并确认名额。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系深体文化网站编辑部？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以通过页脚公布的联系方式与深体文化网站编辑部取得联系。建议在邮件中简要说明来意与背景，我们通常会在三个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>深体文化</h4>
+        <p>深体文化网站持续记录身体美学与城市生活方式，以深度内容连接真实的日常。</p>
+        <p style="margin-top:12px">联系邮箱：hello@shenti-culture.example</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于深体</a></li>
+          <li><a href="#topics">内容专题</a></li>
+          <li><a href="#features">精选文章</a></li>
+          <li><a href="#events">活动资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容须知</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅通讯</a></li>
+          <li><a href="#features">投稿入口</a></li>
+          <li><a href="#" id="shareLink">分享本页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 深体文化网站 · 保留所有权利</span>
+      <span>内容更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('show');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('show');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 文章筛选与搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var oldEmpty = document.getElementById('emptyCard');
+    if(oldEmpty) oldEmpty.remove();
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty-card';
+      empty.id = 'emptyCard';
+      empty.textContent = '没有找到匹配的深体文化文章，换一个关键词试试。';
+      document.getElementById('cardList').appendChild(empty);
+      filterNote.textContent = '当前筛选：' + (currentCat === 'all' ? '全部专题' : currentCat) + (q ? ' · 关键词「' + q + '」' : '') + '，共 0 篇。';
+    }else{
+      filterNote.textContent = '当前筛选：' + (currentCat === 'all' ? '全部专题' : currentCat) + (q ? ' · 关键词「' + q + '」' : '') + '，共 ' + shown + ' 篇。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞状态 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.innerHTML = (liked ? '<span aria-hidden="true">♥</span> ' : '<span aria-hidden="true">♡</span> ') + '<b>' + (base + (liked ? 1 : 0)) + '</b>';
+      if(liked) showToast('已为这篇文章点赞，感谢支持深体文化');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.style.color = '#c0392b';
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.style.color = '';
+    subMsg.textContent = '订阅成功，深体文化通讯将在每周一发送。';
+    showToast('已成功订阅深体文化通讯');
+    subEmail.value = '';
+  });
+
+  /* 分享 / 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast(okMsg); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    copyText(location.href, '页面链接已复制，可分享给朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
