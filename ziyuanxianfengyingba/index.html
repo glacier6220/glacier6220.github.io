@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资源先锋影_资源先锋影平台_影视资源先锋分享</title>
+<meta name="description" content="资源先锋影是专注高清影视资源整理与分享的平台，提供热门电影、剧集、纪录片资源导航与观看指南，更新及时、分类清晰、体验流畅。">
+<meta name="keywords" content="资源先锋影,影视资源,高清电影,剧集资源,纪录片,资源分享">
+<meta name="theme-color" content="#12324f">
+<link rel="canonical" href="https://www.ziyuanxianfengying.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "资源先锋影",
+  "alternateName": "资源先锋影平台",
+  "url": "https://www.ziyuanxianfengying.com/",
+  "description": "专注高清影视资源整理与分享的品牌平台，提供电影、剧集、纪录片资源导航与观看指南。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+  :root{
+    --brand:#12324f;
+    --brand-2:#1f6f8b;
+    --accent:#e2a33c;
+    --accent-soft:#f6e3bd;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --ink:#1c2733;
+    --muted:#5b6b7b;
+    --line:#dbe4ec;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(18,50,79,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{color:var(--accent)}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em}
+  ul{margin:0 0 1em;padding-left:1.2em}
+  .wrap{width:min(1120px,92%);margin-inline:auto}
+  .btn{
+    display:inline-block;padding:.6em 1.2em;border-radius:999px;
+    background:var(--accent);color:#241a05;font-weight:600;border:none;cursor:pointer;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+    font-size:.95rem;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(226,163,60,.4);background:#f0b257;color:#241a05}
+  .btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+  .btn.ghost{background:transparent;border:1.5px solid var(--brand-2);color:var(--brand-2)}
+  .btn.ghost:hover{background:var(--brand-2);color:#fff}
+  .tag{
+    display:inline-block;padding:.15em .7em;border-radius:999px;font-size:.8rem;
+    background:var(--accent-soft);color:#7a4c05;margin:.15em .25em .15em 0;
+  }
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(18,50,79,.95);
+    backdrop-filter:blur(8px);
+    color:#eaf2f8;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.03em}
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--accent),#f6d38b);
+    display:grid;place-items:center;color:#12324f;font-size:1rem;font-weight:900;
+  }
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45em .8em;border-radius:8px;color:#d9e6f0;font-size:.92rem;
+    transition:background .18s ease,color .18s ease;
+  }
+  nav.main a:hover{background:rgba(255,255,255,.12);color:#fff}
+  nav.main a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+  .burger{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;
+    border-radius:8px;padding:.35em .6em;font-size:1.1rem;cursor:pointer;
+  }
+  .burger:focus-visible{outline:2px solid var(--accent)}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(31,111,139,.55),transparent 60%),
+      linear-gradient(160deg,#12324f 0%,#1b4a6b 55%,#1f6f8b 100%);
+    color:#eaf2f8;
+    padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -55% -10%;height:60%;
+    background:radial-gradient(closest-side,rgba(226,163,60,.22),transparent);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{color:#fff;margin-bottom:.5em}
+  .hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe0ec;max-width:38em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .hero-figure{
+    position:relative;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+    border:1px solid rgba(255,255,255,.16);
+  }
+  .hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;
+    background:linear-gradient(transparent,rgba(7,24,38,.9));
+    font-size:.82rem;color:#dbe8f2;
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+  .hero-stats div span{font-size:.82rem;color:#b9cddb}
+
+  /* sections */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .section-head{max-width:48em;margin-bottom:1.8rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+    color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .alt{background:#fff;border-block:1px solid var(--line)}
+
+  /* search & filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+  .searchbox{position:relative;flex:1 1 260px;max-width:420px}
+  .searchbox input{
+    width:100%;padding:.7em 1em .7em 2.4em;border-radius:999px;border:1.5px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .searchbox input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,111,139,.15)}
+  .searchbox::before{
+    content:"⌕";position:absolute;left:.9em;top:50%;transform:translateY(-50%);
+    color:var(--muted);font-size:1.1rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--muted);
+    padding:.35em .9em;border-radius:999px;font-size:.85rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  .grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4e2}
+  .card:focus-within{box-shadow:0 0 0 3px rgba(31,111,139,.2)}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+  .card-body h3{margin-bottom:.4em}
+  .card-body p{font-size:.9rem;color:var(--muted);flex:1;margin-bottom:.9em}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted)}
+  .like{
+    display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:.25em .8em;cursor:pointer;
+    font-size:.82rem;color:var(--muted);transition:all .18s ease;
+  }
+  .like:hover{border-color:#d98c9a;color:#c2566a}
+  .like[aria-pressed="true"]{background:#fdeef1;border-color:#e5a3af;color:#b93d55}
+  .like:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .save{
+    display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:.25em .8em;cursor:pointer;
+    font-size:.82rem;color:var(--muted);transition:all .18s ease;
+  }
+  .save:hover{border-color:var(--accent);color:#8f5c07}
+  .save[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#7a4c05}
+  .save:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .empty{padding:2rem;text-align:center;color:var(--muted);grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* feature columns */
+  .cols{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .colcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+  .colcard .ico{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#1f6f8b,#12324f);color:#fff;font-weight:800;margin-bottom:.8rem;
+  }
+  .colcard h3{font-size:1.08rem}
+  .colcard p{font-size:.9rem;color:var(--muted);margin:0}
+
+  /* about / guide */
+  .split{display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center}
+  .figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .figure figcaption{padding:.6rem .9rem;font-size:.8rem;color:var(--muted);background:#fff}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem;max-width:52em}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:11px;padding:.2rem .2rem;
+    transition:border-color .18s ease;
+  }
+  .faq details[open]{border-color:var(--brand-2)}
+  .faq summary{
+    cursor:pointer;padding:.85em 1.1em;font-weight:600;list-style:none;display:flex;
+    justify-content:space-between;align-items:center;gap:1rem;font-size:.97rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+  .faq details[open] summary::after{content:"－"}
+  .faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:9px}
+  .faq .answer{padding:0 1.1em 1em;color:var(--muted);font-size:.92rem;margin:0}
+
+  /* newsletter / cta */
+  .cta{
+    background:linear-gradient(140deg,#12324f,#1f6f8b);color:#eaf2f8;
+    border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#cfe0ec;max-width:36em;margin-inline:auto}
+  .cta form{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.2rem}
+  .cta input{
+    padding:.7em 1.1em;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.1);color:#fff;min-width:min(300px,80vw);font-size:.95rem;
+  }
+  .cta input::placeholder{color:#a9c2d4}
+  .cta input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.16)}
+  .cta .msg{min-height:1.5em;font-size:.88rem;color:var(--accent-soft);margin-top:.6rem}
+
+  /* footer */
+  footer.site{background:#0d2438;color:#a9c2d4;padding:2.6rem 0 1.6rem;font-size:.9rem}
+  .foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr}
+  footer.site h3{color:#eaf2f8;font-size:1rem;margin-bottom:.7em}
+  footer.site a{color:#a9c2d4}
+  footer.site a:hover{color:var(--accent)}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.45em}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7f9ab0;
+  }
+  .top-btn{
+    position:fixed;right:1rem;bottom:1rem;z-index:70;width:44px;height:44px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+  }
+  .top-btn.show{opacity:1;pointer-events:auto}
+  .top-btn:hover{transform:translateY(-3px);background:var(--brand-2)}
+  .top-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+    background:#0d2438;color:#fff;padding:.65em 1.2em;border-radius:999px;
+    font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:90;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-figure{max-width:620px}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#12324f;
+      border-bottom:1px solid rgba(255,255,255,.1);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.main.open{max-height:520px}
+    nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem}
+    nav.main a{padding:.7em .6em}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="资源先锋影首页">
+      <span class="mark" aria-hidden="true">影</span>
+      <span>资源先锋影</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">资源精选</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">资源先锋影 · 高清影视资源导航</span>
+        <h1 id="hero-title">资源先锋影：把好看的影视资源，整理成一份可信赖的清单</h1>
+        <p class="lead">资源先锋影是一个专注高清影视资源整理与分享的品牌平台。我们以电影、剧集、纪录片三条主线，持续梳理值得观看的片单，用清晰的分类、靠谱的说明和稳定的更新节奏，让每一次寻找资源都更省心。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览资源精选</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3800+</strong><span>已整理资源条目</span></div>
+          <div><strong>30+</strong><span>细分主题片单</span></div>
+          <div><strong>每日</strong><span>片单更新维护</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="资源先锋影整理的高清影视资源与影院放映场景" loading="eager" width="1200" height="750">
+        <figcaption>资源先锋影 · 用清晰的分类与细致的说明，陪你找到下一部想看的作品</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Picks</span>
+        <h2 id="library-title">资源精选：本周值得关注的影视资源</h2>
+        <p>资源先锋影的编辑团队每周从院线新片、热门剧集与经典纪录片中挑选优质条目，围绕故事、制作与观看体验给出简要说明，帮助你快速判断是否合口味。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或关键词" aria-label="搜索影视资源" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按题材筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="电影" aria-pressed="false">电影</button>
+          <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="电影 剧情">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=720&q=65" alt="电影资源推荐：光影交错的影院银幕画面" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>长夜微光</h3>
+            <p>一部节奏克制的剧情电影，以旧城改造为背景，讲述两代人在夜色中寻找生活出口的故事。资源先锋影标注为高清版本，适合安静夜晚独自观看。</p>
+            <div class="card-meta">
+              <span class="tag">电影 · 剧情</span>
+              <span>
+                <button class="like" aria-pressed="false" aria-label="喜欢长夜微光">♥ <span class="n">128</span></button>
+                <button class="save" aria-pressed="false" aria-label="收藏长夜微光">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 悬疑">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=65" alt="剧集资源推荐：电影放映机投射出的光束" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>悬疑剧集资源，共十二集，围绕一座港口小城的旧案重启展开。线索铺陈紧凑，配角塑造扎实，适合喜欢慢热推理的观众连续追看。</p>
+            <div class="card-meta">
+              <span class="tag">剧集 · 悬疑</span>
+              <span>
+                <button class="like" aria-pressed="false" aria-label="喜欢雾港档案">♥ <span class="n">214</span></button>
+                <button class="save" aria-pressed="false" aria-label="收藏雾港档案">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 自然">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=720&q=65" alt="纪录片资源推荐：云雾缭绕的山林自然景观" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>山之间</h3>
+            <p>自然类纪录片资源，历时三年拍摄，记录高海拔地区四季流转与野生动物迁徙。画面质感突出，资源先锋影建议搭配大屏设备观看。</p>
+            <div class="card-meta">
+              <span class="tag">纪录片 · 自然</span>
+              <span>
+                <button class="like" aria-pressed="false" aria-label="喜欢山之间">♥ <span class="n">96</span></button>
+                <button class="save" aria-pressed="false" aria-label="收藏山之间">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画 家庭">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=720&q=65" alt="动画资源推荐：影院座椅与银幕前的观影空间" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>纸飞机计划</h3>
+            <p>家庭向动画电影资源，讲述少年与祖母共同完成一架纸飞机的旅程。色彩明亮、配乐温暖，是适合全家一起观看的轻松选择。</p>
+            <div class="card-meta">
+              <span class="tag">动画 · 家庭</span>
+              <span>
+                <button class="like" aria-pressed="false" aria-label="喜欢纸飞机计划">♥ <span class="n">173</span></button>
+                <button class="save" aria-pressed="false" aria-label="收藏纸飞机计划">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电影 科幻">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=720&q=65" alt="科幻电影资源推荐：电影拍摄现场的灯光氛围" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>轨道之外</h3>
+            <p>科幻题材电影资源，设定在近未来的空间站，讨论记忆与身份的边界。特效服务于叙事，文戏比重较高，适合偏好思辨型科幻的观众。</p>
+            <div class="card-meta">
+              <span class="tag">电影 · 科幻</span>
+              <span>
+                <button class="like" aria-pressed="false" aria-label="喜欢轨道之外">♥ <span class="n">241</span></button>
+                <button class="save" aria-pressed="false" aria-label="收藏轨道之外">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 都市">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=720&q=65" alt="都市剧集资源推荐：夜晚城市街头的霓虹灯光" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>六点零七分</h3>
+            <p>都市情感剧集资源，以一家深夜面馆为叙事核心，串联起不同职业的普通人的日常。台词生活化，节奏舒缓，适合下班后放松观看。</p>
+            <div class="card-meta">
+              <span class="tag">剧集 · 都市</span>
+              <span>
+                <button class="like" aria-pressed="false" aria-label="喜欢六点零七分">♥ <span class="n">158</span></button>
+                <button class="save" aria-pressed="false" aria-label="收藏六点零七分">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的资源，试试其他关键词或切换题材分类。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Us</span>
+        <h2 id="features-title">平台特色：资源先锋影如何把资源整理这件事做细</h2>
+        <p>资源多并不等于好用。资源先锋影坚持人工整理与信息核对，从条目描述、版本说明到观看建议，让每一份资源都带着清晰的使用说明。</p>
+      </div>
+      <div class="cols">
+        <div class="colcard">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>人工筛选，拒绝杂乱</h3>
+          <p>编辑团队按题材、年份和口碑建立筛选标准，剔除描述模糊、信息不全的条目。资源先锋影的每一条推荐都附有简要说明，方便快速判断。</p>
+        </div>
+        <div class="colcard">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>分类清晰，按需索骥</h3>
+          <p>电影、剧集、纪录片、动画四条主线，叠加悬疑、科幻、都市、自然等标签，配合关键词搜索，三层结构让找片不再靠运气。</p>
+        </div>
+        <div class="colcard">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>版本说明，一目了然</h3>
+          <p>清晰标注画质、字幕与时长信息，帮助观众提前了解资源形态。资源先锋影不做夸大描述，只提供可核对的基础信息。</p>
+        </div>
+        <div class="colcard">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>持续更新，紧跟热点</h3>
+          <p>每周补充新条目，节假日前推出主题片单。遇到热门作品上线，资源先锋影会在当周更新专题页，保持内容与观看需求同步。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Viewing Guide</span>
+          <h2 id="guide-title">观看指南：在资源先锋影找到合适的作品</h2>
+          <p>第一次接触资源先锋影的观众，可以从三步开始：先确定今晚的观看时长，再从题材标签里挑选方向，最后参考条目说明决定是否加入清单。资源先锋影把这三步做成了固定流程，减少选择成本。</p>
+          <ul>
+            <li><strong>按时间选：</strong>九十分钟左右的电影适合工作日晚间，长剧集更适合周末集中观看。</li>
+            <li><strong>按心情选：</strong>偏爱推理的读者可关注悬疑与犯罪标签，追求放松的家庭观众可优先动画与家庭向作品。</li>
+            <li><strong>按设备选：</strong>画质突出的自然纪录片适合大屏，都市与情感剧集在手机与平板上同样有良好体验。</li>
+          </ul>
+          <p>资源先锋影也建议保留一点随机性：偶尔从收藏夹里挑一部搁置已久的条目，往往会带来意外收获。平台会在每季度末整理一份「被低估的资源」清单，帮助这些作品重新被看见。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=65" alt="资源先锋影观看指南：观众在影院中挑选影片的场景" loading="lazy" width="1000" height="667">
+          <figcaption>资源先锋影 · 观看指南：从时长、心情到设备，找到今晚适合的那一部</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于资源先锋影的定位、更新方式与使用建议，这里集中回答几个高频问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>资源先锋影主要提供什么内容？</summary>
+          <p class="answer">资源先锋影是影视资源的整理与导航平台，围绕电影、剧集、纪录片和动画提供条目说明、题材分类与观看建议。平台不存放影片本体，重点在信息整理与筛选参考。</p>
+        </details>
+        <details>
+          <summary>条目多久更新一次？</summary>
+          <p class="answer">常规条目每周更新一轮，遇到热门新作上线会临时加更。节假日片单通常在放假前一周发布，帮助读者提前规划观看安排。</p>
+        </details>
+        <details>
+          <summary>如何快速找到适合自己的作品？</summary>
+          <p class="answer">可以使用页面内的搜索框输入片名或题材关键词，也可以点击题材标签筛选。收藏功能会保留你的选择状态，方便下次继续浏览。</p>
+        </details>
+        <details>
+          <summary>平台会推荐冷门作品吗？</summary>
+          <p class="answer">会。资源先锋影每季度整理一份被低估的资源清单，优先纳入口碑不错但讨论度较低的作品，让它们获得更多被看到的机会。</p>
+        </details>
+        <details>
+          <summary>观看时需要注意什么？</summary>
+          <p class="answer">建议根据条目说明确认画质与字幕信息，并选择正规授权渠道观看。资源先锋影倡导尊重版权，平台内容以信息整理和导览为主。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">加入资源先锋影的订阅名单</h2>
+        <p>每周一封简短邮件，汇总本周更新的影视资源与主题片单。不打扰，只在你需要找片时提供一份清晰的清单。</p>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+        <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        <p style="font-size:.82rem;color:#b9cddb;margin-top:1rem">我们尊重你的隐私，订阅可随时取消。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>资源先锋影</h3>
+        <p>专注高清影视资源的整理与分享，用清晰的分类和细致的说明，陪伴每一次找片与观影。</p>
+        <p style="color:#7f9ab0;font-size:.82rem">本站内容为影视资源信息整理与导览，倡导尊重版权，请通过正规授权渠道观看。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">资源精选</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@ziyuanxianfengying.com</li>
+          <li>内容合作：editor@ziyuanxianfengying.com</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 资源先锋影 · 保留所有权利</span>
+      <span>资源先锋影 · 影视资源整理与分享平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // like & save
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var nEl = btn.querySelector('.n');
+      var n = parseInt(nEl.textContent, 10);
+      nEl.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      showToast(on ? '已取消喜欢' : '已加入喜欢的资源');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已收藏到你的清单');
+    });
+  });
+
+  // filter
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // subscribe
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，我们会在每周五发送资源清单。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注资源先锋影');
+  });
+
+  // back to top
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
